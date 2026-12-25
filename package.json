@@ -44,8 +44,7 @@
     "@lit-labs/ssr-dom-shim": "^1.5.0"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
     "prettier": "^3.7.4",
-    "typescript": "^5.9.3"
+    "typescript": "^7.1.2"
   }
 }

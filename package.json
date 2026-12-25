@@ -41,10 +41,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@lit-labs/ssr-dom-shim": "^1.5.0"
+    "@lit-labs/ssr-dom-shim": "^1.6.0"
   },
   "devDependencies": {
-    "prettier": "^3.7.4",
+    "prettier": "^3.10.3",
     "typescript": "^7.1.0"
   }
 }

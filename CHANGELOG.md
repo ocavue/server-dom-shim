@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/ocavue/server-dom-shim/compare/v1.1.0...v1.1.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* declare local aliases in the type declarations ([#6](https://github.com/ocavue/server-dom-shim/issues/6)) ([6827f3b](https://github.com/ocavue/server-dom-shim/commit/6827f3bc74df476c08910c8611de0e60409a92ee))
+
 ## [1.1.0](https://github.com/ocavue/server-dom-shim/compare/v1.0.3...v1.1.0) (2025-12-25)
 
 

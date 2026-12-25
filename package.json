@@ -32,14 +32,6 @@
       "import": "./lib/server-dom-shim.browser.js"
     }
   },
-  "typesVersions": {
-    "*": {
-      "*": [
-        "./dist/*",
-        "./dist/index.d.ts"
-      ]
-    }
-  },
   "files": [
     "lib"
   ],

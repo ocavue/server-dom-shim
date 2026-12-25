@@ -12,9 +12,6 @@ importers:
         specifier: ^1.5.0
         version: 1.5.0
     devDependencies:
-      '@ocavue/tsconfig':
-        specifier: ^0.6.2
-        version: 0.6.2
       '@types/node':
         specifier: ^22.0.0
         version: 22.19.3
@@ -29,9 +26,6 @@ packages:
 
   '@lit-labs/ssr-dom-shim@1.5.0':
     resolution: {integrity: sha512-HLomZXMmrCFHSRKESF5vklAKsDY7/fsT/ZhqCu3V0UoW/Qbv8wxmO4W9bx4KnCCF2Zak4yuk+AGraK/bPmI4kA==}
-
-  '@ocavue/tsconfig@0.6.2':
-    resolution: {integrity: sha512-JqFajBNWVNxMsgeEpMf3kpP8jVZxihvwjZRbqXYDVwMAxP0BAXc7LQvCQRtlomDtm7V2HxrHzydMWIXGZ3VCYg==}
 
   '@types/node@22.19.3':
     resolution: {integrity: sha512-1N9SBnWYOJTrNZCdh/yJE+t910Y128BoyY+zBLWhL3r0TYzlTmFdXrPwHL9DyFZmlEXNQQolTZh3KHV31QDhyA==}
@@ -52,8 +46,6 @@ packages:
 snapshots:
 
   '@lit-labs/ssr-dom-shim@1.5.0': {}
-
-  '@ocavue/tsconfig@0.6.2': {}
 
   '@types/node@22.19.3':
     dependencies:

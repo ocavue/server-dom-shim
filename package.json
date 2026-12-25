@@ -44,7 +44,6 @@
     "@lit-labs/ssr-dom-shim": "^1.5.0"
   },
   "devDependencies": {
-    "@ocavue/tsconfig": "^0.6.2",
     "@types/node": "^22.0.0",
     "prettier": "^3.7.4",
     "typescript": "^5.9.3"

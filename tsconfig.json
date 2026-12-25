@@ -1,4 +1,7 @@
 {
   "extends": "@ocavue/tsconfig/dom/root.json",
+  "compilerOptions": {
+    "skipLibCheck": false
+  },
   "include": ["lib/**/*.js", "lib/**/*.d.ts", "./*.js"]
 }

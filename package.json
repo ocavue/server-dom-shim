@@ -36,18 +36,16 @@
     "lib"
   ],
   "scripts": {
-    "lint": "eslint .",
-    "fix": "eslint --fix . && prettier --write .",
+    "lint": "prettier --check .",
+    "fix": "prettier --write .",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@lit-labs/ssr-dom-shim": "^1.5.0"
   },
   "devDependencies": {
-    "@ocavue/eslint-config": "^3.8.0",
     "@ocavue/tsconfig": "^0.6.2",
     "@types/node": "^22.0.0",
-    "eslint": "^9.39.2",
     "prettier": "^3.7.4",
     "typescript": "^5.9.3"
   }
